@@ -1,0 +1,1407 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.7",
+  "serialNumber": "urn:uuid:68145bb0-fe70-4a47-b879-b237a83ee39d",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-17T13:30:45+00:00",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "manufacturer": {
+            "name": "Aqua Security Software Ltd."
+          },
+          "group": "aquasecurity",
+          "name": "trivy",
+          "version": "0.77.0"
+        }
+      ]
+    },
+    "component": {
+      "bom-ref": "85e711e2-e44f-4778-9541-a95a2df430fc",
+      "type": "application",
+      "name": ".",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:SchemaVersion",
+          "value": "2"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "566fc6ab-5c93-4323-8f07-e8da0656dc10",
+      "type": "application",
+      "name": "pom.xml",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:Class",
+          "value": "lang-pkgs"
+        },
+        {
+          "name": "aquasecurity:trivy:Type",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.fasterxml.woodstox/woodstox-core@7.3.0",
+      "type": "library",
+      "group": "com.fasterxml.woodstox",
+      "name": "woodstox-core",
+      "version": "7.3.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.woodstox/woodstox-core@7.3.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.fasterxml.woodstox:woodstox-core:7.3.0::e0486f55"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.lmax/disruptor@4.0.0",
+      "type": "library",
+      "group": "com.lmax",
+      "name": "disruptor",
+      "version": "4.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.lmax/disruptor@4.0.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.lmax:disruptor:4.0.0::9207021c"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/com.sun.istack/istack-commons-runtime@4.1.2",
+      "type": "library",
+      "group": "com.sun.istack",
+      "name": "istack-commons-runtime",
+      "version": "4.1.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.sun.istack/istack-commons-runtime@4.1.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "com.sun.istack:istack-commons-runtime:4.1.2::5feee66d"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/commons-logging/commons-logging@1.4.0",
+      "type": "library",
+      "group": "commons-logging",
+      "name": "commons-logging",
+      "version": "1.4.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/commons-logging/commons-logging@1.4.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "commons-logging:commons-logging:1.4.0::9232e2c4"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.micrometer/micrometer-commons@1.18.0",
+      "type": "library",
+      "group": "io.micrometer",
+      "name": "micrometer-commons",
+      "version": "1.18.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.micrometer/micrometer-commons@1.18.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.micrometer:micrometer-commons:1.18.0::94478639"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/io.micrometer/micrometer-observation@1.18.0",
+      "type": "library",
+      "group": "io.micrometer",
+      "name": "micrometer-observation",
+      "version": "1.18.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/io.micrometer/micrometer-observation@1.18.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "io.micrometer:micrometer-observation:1.18.0::15b7cdd1"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4",
+      "type": "library",
+      "group": "jakarta.activation",
+      "name": "jakarta.activation-api",
+      "version": "2.1.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "jakarta.activation:jakarta.activation-api:2.1.4::6b9bfc3c"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/jakarta.annotation/jakarta.annotation-api@3.0.0",
+      "type": "library",
+      "group": "jakarta.annotation",
+      "name": "jakarta.annotation-api",
+      "version": "3.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "GPL-2.0-only WITH classpath-exception"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jakarta.annotation/jakarta.annotation-api@3.0.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "jakarta.annotation:jakarta.annotation-api:3.0.0::38f9ab5f"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/jakarta.mail/jakarta.mail-api@2.1.5",
+      "type": "library",
+      "group": "jakarta.mail",
+      "name": "jakarta.mail-api",
+      "version": "2.1.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "GPL-2.0-only WITH classpath-exception"
+          }
+        },
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jakarta.mail/jakarta.mail-api@2.1.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "jakarta.mail:jakarta.mail-api:2.1.5::b3b5148c"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5",
+      "type": "library",
+      "group": "jakarta.xml.bind",
+      "name": "jakarta.xml.bind-api",
+      "version": "4.0.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "jakarta.xml.bind:jakarta.xml.bind-api:4.0.5::c0fc5d45"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/jakarta.xml.soap/jakarta.xml.soap-api@3.0.2",
+      "type": "library",
+      "group": "jakarta.xml.soap",
+      "name": "jakarta.xml.soap-api",
+      "version": "3.0.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jakarta.xml.soap/jakarta.xml.soap-api@3.0.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "jakarta.xml.soap:jakarta.xml.soap-api:3.0.2::7edeba48"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/jakarta.xml.ws/jakarta.xml.ws-api@4.0.3",
+      "type": "library",
+      "group": "jakarta.xml.ws",
+      "name": "jakarta.xml.ws-api",
+      "version": "4.0.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/jakarta.xml.ws/jakarta.xml.ws-api@4.0.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "jakarta.xml.ws:jakarta.xml.ws-api:4.0.3::c39f66d5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-core@4.2.5",
+      "type": "library",
+      "group": "org.apache.cxf",
+      "name": "cxf-core",
+      "version": "4.2.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.cxf/cxf-core@4.2.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.cxf:cxf-core:4.2.5::45fc5933"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-bindings-soap@4.2.5",
+      "type": "library",
+      "group": "org.apache.cxf",
+      "name": "cxf-rt-bindings-soap",
+      "version": "4.2.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-bindings-soap@4.2.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.cxf:cxf-rt-bindings-soap:4.2.5::15e186ab"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-bindings-xml@4.2.5",
+      "type": "library",
+      "group": "org.apache.cxf",
+      "name": "cxf-rt-bindings-xml",
+      "version": "4.2.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-bindings-xml@4.2.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.cxf:cxf-rt-bindings-xml:4.2.5::140faa7f"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-databinding-jaxb@4.2.5",
+      "type": "library",
+      "group": "org.apache.cxf",
+      "name": "cxf-rt-databinding-jaxb",
+      "version": "4.2.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-databinding-jaxb@4.2.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.cxf:cxf-rt-databinding-jaxb:4.2.5::a83f7c85"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxws@4.2.5",
+      "type": "library",
+      "group": "org.apache.cxf",
+      "name": "cxf-rt-frontend-jaxws",
+      "version": "4.2.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxws@4.2.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.cxf:cxf-rt-frontend-jaxws:4.2.5::245d35cd"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-frontend-simple@4.2.5",
+      "type": "library",
+      "group": "org.apache.cxf",
+      "name": "cxf-rt-frontend-simple",
+      "version": "4.2.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-frontend-simple@4.2.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.cxf:cxf-rt-frontend-simple:4.2.5::3429f401"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-transports-http@4.2.5",
+      "type": "library",
+      "group": "org.apache.cxf",
+      "name": "cxf-rt-transports-http",
+      "version": "4.2.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-transports-http@4.2.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.cxf:cxf-rt-transports-http:4.2.5::d96d26fc"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-ws-addr@4.2.5",
+      "type": "library",
+      "group": "org.apache.cxf",
+      "name": "cxf-rt-ws-addr",
+      "version": "4.2.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-ws-addr@4.2.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.cxf:cxf-rt-ws-addr:4.2.5::76c574c3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-ws-policy@4.2.5",
+      "type": "library",
+      "group": "org.apache.cxf",
+      "name": "cxf-rt-ws-policy",
+      "version": "4.2.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-ws-policy@4.2.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.cxf:cxf-rt-ws-policy:4.2.5::6e5dbc31"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.cxf/cxf-rt-wsdl@4.2.5",
+      "type": "library",
+      "group": "org.apache.cxf",
+      "name": "cxf-rt-wsdl",
+      "version": "4.2.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.cxf/cxf-rt-wsdl@4.2.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.cxf:cxf-rt-wsdl:4.2.5::8ebc6a6a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.neethi/neethi@3.2.4",
+      "type": "library",
+      "group": "org.apache.neethi",
+      "name": "neethi",
+      "version": "3.2.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.neethi/neethi@3.2.4",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.neethi:neethi:3.2.4::9bdbe3f4"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.apache.ws.xmlschema/xmlschema-core@2.3.3",
+      "type": "library",
+      "group": "org.apache.ws.xmlschema",
+      "name": "xmlschema-core",
+      "version": "2.3.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.ws.xmlschema/xmlschema-core@2.3.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.apache.ws.xmlschema:xmlschema-core:2.3.3::a6cc2288"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.codehaus.woodstox/stax2-api@4.3.1",
+      "type": "library",
+      "group": "org.codehaus.woodstox",
+      "name": "stax2-api",
+      "version": "4.3.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-2-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.codehaus.woodstox/stax2-api@4.3.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.codehaus.woodstox:stax2-api:4.3.1::38c252e0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.eclipse.angus/angus-activation@2.0.3",
+      "type": "library",
+      "group": "org.eclipse.angus",
+      "name": "angus-activation",
+      "version": "2.0.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.angus/angus-activation@2.0.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.eclipse.angus:angus-activation:2.0.3::bbc22b7b"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.eclipse.angus/angus-mail@2.0.5",
+      "type": "library",
+      "group": "org.eclipse.angus",
+      "name": "angus-mail",
+      "version": "2.0.5",
+      "licenses": [
+        {
+          "license": {
+            "id": "EPL-2.0"
+          }
+        },
+        {
+          "license": {
+            "name": "GPL-2.0-only WITH classpath-exception"
+          }
+        },
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.eclipse.angus/angus-mail@2.0.5",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.eclipse.angus:angus-mail:2.0.5::324704f8"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.9",
+      "type": "library",
+      "group": "org.glassfish.jaxb",
+      "name": "jaxb-core",
+      "version": "4.0.9",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.9",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.glassfish.jaxb:jaxb-core:4.0.9::3fd8a599"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.9",
+      "type": "library",
+      "group": "org.glassfish.jaxb",
+      "name": "jaxb-runtime",
+      "version": "4.0.9",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.9",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.glassfish.jaxb:jaxb-runtime:4.0.9::77001769"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.glassfish.jaxb/txw2@4.0.9",
+      "type": "library",
+      "group": "org.glassfish.jaxb",
+      "name": "txw2",
+      "version": "4.0.9",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.glassfish.jaxb/txw2@4.0.9",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.glassfish.jaxb:txw2:4.0.9::6745242a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.jspecify/jspecify@1.0.1",
+      "type": "library",
+      "group": "org.jspecify",
+      "name": "jspecify",
+      "version": "1.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.jspecify/jspecify@1.0.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.jspecify:jspecify:1.0.1::cc20b1ce"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.ow2.asm/asm@9.11.1",
+      "type": "library",
+      "group": "org.ow2.asm",
+      "name": "asm",
+      "version": "9.11.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.ow2.asm/asm@9.11.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.ow2.asm:asm:9.11.1::753100bb"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.slf4j/slf4j-api@2.0.20",
+      "type": "library",
+      "group": "org.slf4j",
+      "name": "slf4j-api",
+      "version": "2.0.20",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.slf4j/slf4j-api@2.0.20",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.slf4j:slf4j-api:2.0.20::596e627a"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework/spring-aop@7.1.0",
+      "type": "library",
+      "group": "org.springframework",
+      "name": "spring-aop",
+      "version": "7.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-aop@7.1.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework:spring-aop:7.1.0::92d77f73"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework/spring-beans@7.1.0",
+      "type": "library",
+      "group": "org.springframework",
+      "name": "spring-beans",
+      "version": "7.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-beans@7.1.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework:spring-beans:7.1.0::682bc1a3"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework/spring-context@7.1.0",
+      "type": "library",
+      "group": "org.springframework",
+      "name": "spring-context",
+      "version": "7.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-context@7.1.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework:spring-context:7.1.0::9eb4499e"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework/spring-core@7.1.0",
+      "type": "library",
+      "group": "org.springframework",
+      "name": "spring-core",
+      "version": "7.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-core@7.1.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework:spring-core:7.1.0::efe426f0"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/org.springframework/spring-expression@7.1.0",
+      "type": "library",
+      "group": "org.springframework",
+      "name": "spring-expression",
+      "version": "7.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.springframework/spring-expression@7.1.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "org.springframework:spring-expression:7.1.0::3c4af6f5"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/se.skltp.tak/tak-schemas@4.4.1",
+      "type": "library",
+      "group": "se.skltp.tak",
+      "name": "tak-schemas",
+      "version": "4.4.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/se.skltp.tak/tak-schemas@4.4.1",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "se.skltp.tak:tak-schemas:4.4.1::75e3f75e"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/se.skltp.takcache/takcache@3.1.0",
+      "type": "library",
+      "group": "se.skltp.takcache",
+      "name": "takcache",
+      "version": "3.1.0",
+      "purl": "pkg:maven/se.skltp.takcache/takcache@3.1.0",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "se.skltp.takcache:takcache:3.1.0::50a70333"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/wsdl4j/wsdl4j@1.6.3",
+      "type": "library",
+      "group": "wsdl4j",
+      "name": "wsdl4j",
+      "version": "1.6.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "CPL-1.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/wsdl4j/wsdl4j@1.6.3",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "wsdl4j:wsdl4j:1.6.3::6e92f922"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:maven/xml-resolver/xml-resolver@1.2",
+      "type": "library",
+      "group": "xml-resolver",
+      "name": "xml-resolver",
+      "version": "1.2",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/xml-resolver/xml-resolver@1.2",
+      "properties": [
+        {
+          "name": "aquasecurity:trivy:PkgID",
+          "value": "xml-resolver:xml-resolver:1.2::df880a9e"
+        },
+        {
+          "name": "aquasecurity:trivy:PkgType",
+          "value": "pom"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "566fc6ab-5c93-4323-8f07-e8da0656dc10",
+      "dependsOn": [
+        "pkg:maven/se.skltp.takcache/takcache@3.1.0"
+      ]
+    },
+    {
+      "ref": "85e711e2-e44f-4778-9541-a95a2df430fc",
+      "dependsOn": [
+        "566fc6ab-5c93-4323-8f07-e8da0656dc10"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.woodstox/woodstox-core@7.3.0",
+      "dependsOn": [
+        "pkg:maven/org.codehaus.woodstox/stax2-api@4.3.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.lmax/disruptor@4.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.sun.istack/istack-commons-runtime@4.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/commons-logging/commons-logging@1.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/io.micrometer/micrometer-commons@1.18.0",
+      "dependsOn": [
+        "pkg:maven/org.jspecify/jspecify@1.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/io.micrometer/micrometer-observation@1.18.0",
+      "dependsOn": [
+        "pkg:maven/io.micrometer/micrometer-commons@1.18.0",
+        "pkg:maven/org.jspecify/jspecify@1.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/jakarta.annotation/jakarta.annotation-api@3.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/jakarta.mail/jakarta.mail-api@2.1.5",
+      "dependsOn": [
+        "pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4"
+      ]
+    },
+    {
+      "ref": "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5",
+      "dependsOn": [
+        "pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4"
+      ]
+    },
+    {
+      "ref": "pkg:maven/jakarta.xml.soap/jakarta.xml.soap-api@3.0.2",
+      "dependsOn": [
+        "pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4"
+      ]
+    },
+    {
+      "ref": "pkg:maven/jakarta.xml.ws/jakarta.xml.ws-api@4.0.3",
+      "dependsOn": [
+        "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5",
+        "pkg:maven/jakarta.xml.soap/jakarta.xml.soap-api@3.0.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.cxf/cxf-core@4.2.5",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.woodstox/woodstox-core@7.3.0",
+        "pkg:maven/jakarta.annotation/jakarta.annotation-api@3.0.0",
+        "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5",
+        "pkg:maven/org.apache.ws.xmlschema/xmlschema-core@2.3.3",
+        "pkg:maven/org.eclipse.angus/angus-activation@2.0.3",
+        "pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.9"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.cxf/cxf-rt-bindings-soap@4.2.5",
+      "dependsOn": [
+        "pkg:maven/jakarta.xml.soap/jakarta.xml.soap-api@3.0.2",
+        "pkg:maven/jakarta.xml.ws/jakarta.xml.ws-api@4.0.3",
+        "pkg:maven/org.apache.cxf/cxf-core@4.2.5",
+        "pkg:maven/org.apache.cxf/cxf-rt-databinding-jaxb@4.2.5",
+        "pkg:maven/org.apache.cxf/cxf-rt-wsdl@4.2.5",
+        "pkg:maven/org.eclipse.angus/angus-activation@2.0.3"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.cxf/cxf-rt-bindings-xml@4.2.5",
+      "dependsOn": [
+        "pkg:maven/org.apache.cxf/cxf-core@4.2.5"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.cxf/cxf-rt-databinding-jaxb@4.2.5",
+      "dependsOn": [
+        "pkg:maven/org.apache.cxf/cxf-core@4.2.5",
+        "pkg:maven/org.apache.cxf/cxf-rt-wsdl@4.2.5"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxws@4.2.5",
+      "dependsOn": [
+        "pkg:maven/org.apache.cxf/cxf-core@4.2.5",
+        "pkg:maven/org.apache.cxf/cxf-rt-bindings-soap@4.2.5",
+        "pkg:maven/org.apache.cxf/cxf-rt-bindings-xml@4.2.5",
+        "pkg:maven/org.apache.cxf/cxf-rt-frontend-simple@4.2.5",
+        "pkg:maven/org.apache.cxf/cxf-rt-ws-addr@4.2.5",
+        "pkg:maven/org.eclipse.angus/angus-activation@2.0.3",
+        "pkg:maven/org.ow2.asm/asm@9.11.1",
+        "pkg:maven/xml-resolver/xml-resolver@1.2"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.cxf/cxf-rt-frontend-simple@4.2.5",
+      "dependsOn": [
+        "pkg:maven/org.apache.cxf/cxf-core@4.2.5",
+        "pkg:maven/org.apache.cxf/cxf-rt-bindings-soap@4.2.5",
+        "pkg:maven/org.apache.cxf/cxf-rt-wsdl@4.2.5",
+        "pkg:maven/org.eclipse.angus/angus-mail@2.0.5"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.cxf/cxf-rt-transports-http@4.2.5",
+      "dependsOn": [
+        "pkg:maven/org.apache.cxf/cxf-core@4.2.5",
+        "pkg:maven/org.jspecify/jspecify@1.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.cxf/cxf-rt-ws-addr@4.2.5",
+      "dependsOn": [
+        "pkg:maven/org.apache.cxf/cxf-core@4.2.5",
+        "pkg:maven/org.apache.cxf/cxf-rt-bindings-soap@4.2.5",
+        "pkg:maven/org.apache.cxf/cxf-rt-ws-policy@4.2.5"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.cxf/cxf-rt-ws-policy@4.2.5",
+      "dependsOn": [
+        "pkg:maven/org.apache.cxf/cxf-core@4.2.5",
+        "pkg:maven/org.apache.neethi/neethi@3.2.4",
+        "pkg:maven/wsdl4j/wsdl4j@1.6.3"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.cxf/cxf-rt-wsdl@4.2.5",
+      "dependsOn": [
+        "pkg:maven/org.apache.cxf/cxf-core@4.2.5",
+        "pkg:maven/org.ow2.asm/asm@9.11.1",
+        "pkg:maven/wsdl4j/wsdl4j@1.6.3"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.neethi/neethi@3.2.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.ws.xmlschema/xmlschema-core@2.3.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.codehaus.woodstox/stax2-api@4.3.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.angus/angus-activation@2.0.3",
+      "dependsOn": [
+        "pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.eclipse.angus/angus-mail@2.0.5",
+      "dependsOn": [
+        "pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4",
+        "pkg:maven/jakarta.mail/jakarta.mail-api@2.1.5",
+        "pkg:maven/org.eclipse.angus/angus-activation@2.0.3"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.9",
+      "dependsOn": [
+        "pkg:maven/com.sun.istack/istack-commons-runtime@4.1.2",
+        "pkg:maven/jakarta.activation/jakarta.activation-api@2.1.4",
+        "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5",
+        "pkg:maven/org.eclipse.angus/angus-activation@2.0.3",
+        "pkg:maven/org.glassfish.jaxb/txw2@4.0.9"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.9",
+      "dependsOn": [
+        "pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.9"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.glassfish.jaxb/txw2@4.0.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.jspecify/jspecify@1.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.ow2.asm/asm@9.11.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.slf4j/slf4j-api@2.0.20",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-aop@7.1.0",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-beans@7.1.0",
+        "pkg:maven/org.springframework/spring-core@7.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-beans@7.1.0",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-core@7.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-context@7.1.0",
+      "dependsOn": [
+        "pkg:maven/io.micrometer/micrometer-observation@1.18.0",
+        "pkg:maven/org.springframework/spring-aop@7.1.0",
+        "pkg:maven/org.springframework/spring-beans@7.1.0",
+        "pkg:maven/org.springframework/spring-core@7.1.0",
+        "pkg:maven/org.springframework/spring-expression@7.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-core@7.1.0",
+      "dependsOn": [
+        "pkg:maven/commons-logging/commons-logging@1.4.0",
+        "pkg:maven/org.jspecify/jspecify@1.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.springframework/spring-expression@7.1.0",
+      "dependsOn": [
+        "pkg:maven/org.springframework/spring-core@7.1.0"
+      ]
+    },
+    {
+      "ref": "pkg:maven/se.skltp.tak/tak-schemas@4.4.1",
+      "dependsOn": [
+        "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.5",
+        "pkg:maven/jakarta.xml.ws/jakarta.xml.ws-api@4.0.3"
+      ]
+    },
+    {
+      "ref": "pkg:maven/se.skltp.takcache/takcache@3.1.0",
+      "dependsOn": [
+        "pkg:maven/com.lmax/disruptor@4.0.0",
+        "pkg:maven/org.apache.cxf/cxf-rt-frontend-jaxws@4.2.5",
+        "pkg:maven/org.apache.cxf/cxf-rt-transports-http@4.2.5",
+        "pkg:maven/org.slf4j/slf4j-api@2.0.20",
+        "pkg:maven/org.springframework/spring-beans@7.1.0",
+        "pkg:maven/org.springframework/spring-context@7.1.0",
+        "pkg:maven/se.skltp.tak/tak-schemas@4.4.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/wsdl4j/wsdl4j@1.6.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/xml-resolver/xml-resolver@1.2",
+      "dependsOn": []
+    }
+  ],
+  "vulnerabilities": []
+}
